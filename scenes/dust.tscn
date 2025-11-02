@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://dskxaupyatvvs"]
+
+[ext_resource type="Texture2D" uid="uid://dvalymtint6ke" path="res://assets/dust.png" id="1_c43mm"]
+
+[sub_resource type="Gradient" id="Gradient_n7s5k"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_sse1k"]
+gradient = SubResource("Gradient_n7s5k")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_1kmfj"]
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 5.0
+spread = 35.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.099999994
+scale_max = 0.29999998
+color_ramp = SubResource("GradientTexture1D_sse1k")
+
+[node name="Dust" type="GPUParticles2D"]
+texture = ExtResource("1_c43mm")
+lifetime = 0.6
+explosiveness = 0.8
+randomness = 0.7
+process_material = SubResource("ParticleProcessMaterial_1kmfj")

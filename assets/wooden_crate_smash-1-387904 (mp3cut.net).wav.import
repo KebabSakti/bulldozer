@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://beetl1sy06jpy"
+path="res://.godot/imported/wooden_crate_smash-1-387904 (mp3cut.net).wav-e0fed78c0293a1c483dad58d6b69bf80.sample"
+
+[deps]
+
+source_file="res://assets/wooden_crate_smash-1-387904 (mp3cut.net).wav"
+dest_files=["res://.godot/imported/wooden_crate_smash-1-387904 (mp3cut.net).wav-e0fed78c0293a1c483dad58d6b69bf80.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

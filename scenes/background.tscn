@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://btqowgn0esq1f"]
+
+[ext_resource type="Texture2D" uid="uid://d3e6hd4kmk6rw" path="res://assets/parallax/desert/desert_sky.png" id="1_bkp1e"]
+[ext_resource type="Texture2D" uid="uid://bip1sgxry6o2n" path="res://assets/parallax/desert/desert_cloud.png" id="2_y0upk"]
+
+[node name="Background" type="Node2D"]
+
+[node name="Sky" type="Parallax2D" parent="."]
+repeat_size = Vector2(1150, 0)
+repeat_times = 2
+
+[node name="DesertSky" type="Sprite2D" parent="Sky"]
+position = Vector2(575.5, 509)
+scale = Vector2(0.6057895, 1.018)
+texture = ExtResource("1_bkp1e")
+
+[node name="Cloud" type="Parallax2D" parent="."]
+repeat_size = Vector2(1150, 0)
+repeat_times = 2
+
+[node name="DesertCloud" type="Sprite2D" parent="Cloud"]
+position = Vector2(574.24994, 435)
+scale = Vector2(0.6071053, 0.866)
+texture = ExtResource("2_y0upk")

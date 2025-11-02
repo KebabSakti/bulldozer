@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxq38wlry67i8"
+path="res://.godot/imported/016250_20170406-a-bulldozer-56078 (mp3cut.net)(2).wav-ff3ac5c9e85e666140edfc65a2fed87a.sample"
+
+[deps]
+
+source_file="res://assets/016250_20170406-a-bulldozer-56078 (mp3cut.net)(2).wav"
+dest_files=["res://.godot/imported/016250_20170406-a-bulldozer-56078 (mp3cut.net)(2).wav-ff3ac5c9e85e666140edfc65a2fed87a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
