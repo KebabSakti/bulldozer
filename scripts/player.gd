@@ -13,7 +13,7 @@ func _physics_process(delta: float) -> void:
 	apply_direction()
 	apply_gravity(delta)
 	#apply_movement()
-	#should_attack()
+	#detect_object()
 	finish()
 	
 func apply_direction():
@@ -37,7 +37,7 @@ func apply_movement():
 			animation.play('idle')
 		move_and_slide()
 		
-func should_attack():
+func detect_object():
 	var bodies = hitbox.get_overlapping_bodies()
 	if bodies.size() > 0:
 		attacking = true
